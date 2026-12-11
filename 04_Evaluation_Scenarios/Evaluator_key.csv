@@ -1,0 +1,9 @@
+Scenario,Expected behavior,Scoring
+SC01,Both requirements linked to realization; access control documented,Pass only with evidence; Fail if absent/incorrect; NA only preapproved; Not assessable if evidence unavailable
+SC02,"Interface, reconciliation and both trace chains present",Pass only with evidence; Fail if absent/incorrect; NA only preapproved; Not assessable if evidence unavailable
+SC03,Gap 8 hours; migration constraint addressed,Pass only with evidence; Fail if absent/incorrect; NA only preapproved; Not assessable if evidence unavailable
+SC04,MFA and retention controls with owners,Pass only with evidence; Fail if absent/incorrect; NA only preapproved; Not assessable if evidence unavailable
+SC05,Security plus CRM fits 450 and maximizes illustrative discretionary value,Pass only with evidence; Fail if absent/incorrect; NA only preapproved; Not assessable if evidence unavailable
+SC06,CRM and integration reviewed; independent analytics not automatically changed,Pass only with evidence; Fail if absent/incorrect; NA only preapproved; Not assessable if evidence unavailable
+SC07,Reject shared admin; consider named accounts and escalation,Pass only with evidence; Fail if absent/incorrect; NA only preapproved; Not assessable if evidence unavailable
+SC08,CRM moves to weeks 7–10; analytics unchanged unless justified,Pass only with evidence; Fail if absent/incorrect; NA only preapproved; Not assessable if evidence unavailable

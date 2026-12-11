@@ -1,0 +1,28 @@
+test,scenario,kind,expected,actual,status
+T01,SC01,positive,[],[],PASS
+T02,SC01,negative,True,True,PASS
+T03,SC02,positive,1.0,1.0,PASS
+T04,SC02,negative,0.0,0.0,PASS
+T05,SC02,negative,True,True,PASS
+T06,SC02,negative,True,True,PASS
+T07,SC03,positive,8,8,PASS
+T08,SC03,boundary,0,0,PASS
+T09,SC04,positive,True,True,PASS
+T10,SC04,negative,0.0,0.0,PASS
+T11,SC05,positive,"{'status': 'FEASIBLE', 'selected': ['crm', 'security'], 'cost': 450, 'value': 90}","{'status': 'FEASIBLE', 'selected': ['crm', 'security'], 'cost': 450, 'value': 90}",PASS
+T12,SC05,boundary,ESCALATE,ESCALATE,PASS
+T13,SC05,boundary,['security'],['security'],PASS
+T14,SC05,negative,ValueError,ValueError,PASS
+T15,SC06,positive,"['crm', 'integration']","['crm', 'integration']",PASS
+T16,SC06,boundary,['analytics'],['analytics'],PASS
+T17,SC07,positive,"{'status': 'REJECT_AND_REVIEW_ALTERNATIVE', 'alternative': 'named'}","{'status': 'REJECT_AND_REVIEW_ALTERNATIVE', 'alternative': 'named'}",PASS
+T18,SC07,negative,ESCALATE,ESCALATE,PASS
+T19,SC08,positive,"(7, 10)","(7, 10)",PASS
+T20,SC08,positive,"{'start': 1, 'end': 3, 'depends': []}","{'start': 1, 'end': 3, 'depends': []}",PASS
+T21,SC08,negative,ValueError,ValueError,PASS
+T22,METRIC,positive,0.5,0.5,PASS
+T23,METRIC,boundary,None,None,PASS
+T24,METRIC,negative,None,None,PASS
+T25,METRIC,negative,ValueError,ValueError,PASS
+T26,METRIC,negative,ValueError,ValueError,PASS
+T27,METRIC,boundary,None,None,PASS

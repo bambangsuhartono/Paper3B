@@ -1,0 +1,3 @@
+# S4. Computational verification protocol
+
+The original suite contains 27 developer-defined cases. The extended suite contains 11 single-link deletions, 851 integer budgets (0–850 million IDR), 13 delay values (0–12 weeks), 27 combinations of three rating states for three units, and four robustness probes. Expected outputs and actual outputs are in the CSV files. Inputs are embedded in the two executable test scripts. Pass means equality to the predefined expected output as implemented in each test. The budget sweep tests expected objective value or escalation, not the identity of every selected portfolio. The original and extended suites are not statistically independent samples.

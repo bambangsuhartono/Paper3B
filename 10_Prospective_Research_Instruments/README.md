@@ -1,0 +1,2 @@
+# Prospective instruments — NOT used
+These are historic draft instruments and protocols for independent human evaluation. No responses were collected for the computational study reported in manuscript V3.0. The older statistical planning methods in these files are not part of the current results. Do not use these files as empirical evidence. The authors should approve any subsequent recruitment and analysis protocol.
